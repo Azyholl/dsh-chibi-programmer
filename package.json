@@ -1,0 +1,48 @@
+{
+  "name": "dsh-chibi-programmer",
+  "version": "0.1.0",
+  "description": "Анимированный chibi-программист маскот для DeepSeek Harness (DHS/DSH): плавающий компаньон с ноутбуком, статусами генерации, быстрым чатом по наведению, уведомлениями и простой озвучкой",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "dhs",
+    "mascot",
+    "chibi",
+    "programmer"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dsh": ">=0.1.0-rc.5",
+      "profiles": ["web"]
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "assets"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "echo 'no tsc required for prebuilt'"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0",
+    "react": ">=18.2.0"
+  }
+}

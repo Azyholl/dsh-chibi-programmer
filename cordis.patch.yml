@@ -1,0 +1,4 @@
+# Bundle patch: монтирует chibi-маскота в web-профиль DSH
+- insert:
+    - id: ui-chibi-programmer
+      name: 'dsh-chibi-programmer'
